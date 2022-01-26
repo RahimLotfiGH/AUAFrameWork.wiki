@@ -1,0 +1,32 @@
+Minimum benefits of using the AUA framework
+• Reducing the software development costs,
+• Saving time,
+• Convenient maintenance,
+• Quality product,
+
+Features of AUA Framework
+• Service architecture infrastructure based on up-to-date architectures,
+• Reporting infrastructure,
+• Infrastructure working with views, procedures and tables,
+• Encryption algorithms and security considerations,
+• Advanced modeling and mapping to capture complex reports and queries,
+• User access control level,
+• Layering and categorizing services,
+• Infrastructure for calling external services,
+• Writing infrastructure for simple and complex operations on entities and models,
+• Infrastructure for caching data(In-Memory),
+• The team is not involved in the infrastructure, thus minimizing mistakes and errors,
+• Having a naming pattern for all concepts,
+• Possibility of developing the software in a simple and fast way,
+• Saving time,
+• The modules and classes in the framework make the process of software development and creation much easier. These modules are already tested and work perfectly,
+• Reducing the software development costs,
+• Using the functions and methods in the framework, we can ensure that we have used standard and normal codes,
+• The features that the framework provides for you make you needless to have great deal of information on software development,
+• No need to write a proprietary framework,
+• Attracting programmers for faster development and collaboration (project codes can easily be understood by tutorial videos),
+• Finding and removing errors (especially security errors) much faster by the development team,
+• Existence of many packages and extensions for the framework,
+• Cleaner codes and higher readability,
+• Using the framework increases the programmer's knowledge because the frameworks have been written by the best programmers and seeing clean and professional code gives a good view to the programmer.
+We have used the AUA framework in various architectures such as Micro service - CQRS - and obtained good results. The AUA framework is based on the ASP.net MVC Core, the .Net Framework version of which is also available. 
